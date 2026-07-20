@@ -1,8 +1,8 @@
 AC_INIT(cpmfs.c)
 AC_CONFIG_HEADERS([config.h])
 AC_CANONICAL_HOST
-VERSION=2.23
-UPDATED='November 2, 2022'
+VERSION=2.24
+UPDATED='March 15, 2026'
 
 DEVICE="posix"
 TERM="curses"
